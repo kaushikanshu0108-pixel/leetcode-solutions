@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0189-rotate-array) |
+| [0289-game-of-life](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0289-game-of-life) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0605-can-place-flowers](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0605-can-place-flowers) |
 | [0628-maximum-product-of-three-numbers](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
@@ -229,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0054-spiral-matrix) |
+| [0289-game-of-life](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0289-game-of-life) |
 | [0832-flipping-an-image](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0832-flipping-an-image) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 ## Timsort
@@ -241,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0074-search-a-2d-matrix) |
+| [0289-game-of-life](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0289-game-of-life) |
 | [0661-image-smoother](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0661-image-smoother) |
 | [0832-flipping-an-image](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0832-flipping-an-image) |
 | [1329-sort-the-matrix-diagonally](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/1329-sort-the-matrix-diagonally) |
