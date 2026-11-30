@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0119-pascals-triangle-ii](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0119-pascals-triangle-ii) |
+| [0135-candy](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0135-candy) |
 | [0152-maximum-product-subarray](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0152-maximum-product-subarray) |
 | [0162-find-peak-element](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0169-majority-element) |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0011-container-with-most-water) |
+| [0135-candy](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0135-candy) |
 | [0605-can-place-flowers](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0605-can-place-flowers) |
 | [0881-boats-to-save-people](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0881-boats-to-save-people) |
 ## Sorting
