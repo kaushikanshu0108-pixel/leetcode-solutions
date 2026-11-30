@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0724-find-pivot-index) |
 | [0875-koko-eating-bananas](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0875-koko-eating-bananas) |
 | [0918-maximum-sum-circular-subarray](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0918-maximum-sum-circular-subarray) |
+| [1695-maximum-erasure-value](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/1695-maximum-erasure-value) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Math
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0169-majority-element) |
 | [1079-letter-tile-possibilities](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/1079-letter-tile-possibilities) |
+| [1695-maximum-erasure-value](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/1695-maximum-erasure-value) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Counting
 |  |
@@ -155,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0643-maximum-average-subarray-i) |
+| [1695-maximum-erasure-value](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/1695-maximum-erasure-value) |
 ## Queue
 |  |
 | ------- |
