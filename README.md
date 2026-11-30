@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0189-rotate-array](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0241-different-ways-to-add-parentheses](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0241-different-ways-to-add-parentheses) |
+| [0282-expression-add-operators](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0282-expression-add-operators) |
 | [0441-arranging-coins](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0441-arranging-coins) |
 | [0509-fibonacci-number](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0509-fibonacci-number) |
 ## Two Pointers
@@ -119,9 +120,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0241-different-ways-to-add-parentheses](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0241-different-ways-to-add-parentheses) |
+| [0282-expression-add-operators](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0282-expression-add-operators) |
 | [0344-reverse-string](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0344-reverse-string) |
 ## Bracket Sequences
 |  |
 | ------- |
 | [0241-different-ways-to-add-parentheses](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0241-different-ways-to-add-parentheses) |
+## Backtracking
+|  |
+| ------- |
+| [0282-expression-add-operators](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0282-expression-add-operators) |
 <!---LeetCode Topics End-->
