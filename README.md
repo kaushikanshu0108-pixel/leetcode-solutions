@@ -177,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1079-letter-tile-possibilities](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/1079-letter-tile-possibilities) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1695-maximum-erasure-value](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/1695-maximum-erasure-value) |
+| [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Counting
 |  |
@@ -185,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0383-ransom-note) |
 | [1079-letter-tile-possibilities](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/1079-letter-tile-possibilities) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/1394-find-lucky-integer-in-an-array) |
+| [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
@@ -211,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0541-reverse-string-ii](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0541-reverse-string-ii) |
 | [0709-to-lower-case](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0709-to-lower-case) |
 | [1079-letter-tile-possibilities](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/1079-letter-tile-possibilities) |
+| [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 ## Bracket Sequences
 |  |
 | ------- |
