@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0344-reverse-string) |
+| [0541-reverse-string-ii](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0541-reverse-string-ii) |
 | [0832-flipping-an-image](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0832-flipping-an-image) |
 | [0881-boats-to-save-people](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
@@ -197,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0241-different-ways-to-add-parentheses](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0241-different-ways-to-add-parentheses) |
 | [0282-expression-add-operators](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0282-expression-add-operators) |
 | [0344-reverse-string](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0344-reverse-string) |
+| [0541-reverse-string-ii](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0541-reverse-string-ii) |
 | [0709-to-lower-case](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0709-to-lower-case) |
 | [1079-letter-tile-possibilities](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/1079-letter-tile-possibilities) |
 ## Bracket Sequences
