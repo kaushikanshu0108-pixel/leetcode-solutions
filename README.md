@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0724-find-pivot-index) |
+| [0832-flipping-an-image](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0832-flipping-an-image) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0875-koko-eating-bananas) |
 | [0881-boats-to-save-people](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0881-boats-to-save-people) |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0344-reverse-string) |
+| [0832-flipping-an-image](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0832-flipping-an-image) |
 | [0881-boats-to-save-people](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/2161-partition-array-according-to-given-pivot) |
@@ -205,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0779-k-th-symbol-in-grammar](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0779-k-th-symbol-in-grammar) |
+| [0832-flipping-an-image](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0832-flipping-an-image) |
 ## Sliding Window
 |  |
 | ------- |
@@ -223,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0054-spiral-matrix) |
+| [0832-flipping-an-image](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0832-flipping-an-image) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 ## Timsort
 |  |
@@ -234,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0074-search-a-2d-matrix) |
+| [0832-flipping-an-image](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0832-flipping-an-image) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 ## Ternary Search
 |  |
