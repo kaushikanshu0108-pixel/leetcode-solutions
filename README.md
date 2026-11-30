@@ -223,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0557-reverse-words-in-a-string-iii](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0709-to-lower-case](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0709-to-lower-case) |
 | [1079-letter-tile-possibilities](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/1079-letter-tile-possibilities) |
+| [1392-longest-happy-prefix](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/1392-longest-happy-prefix) |
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 ## Bracket Sequences
 |  |
@@ -289,18 +290,29 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0459-repeated-substring-pattern](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0459-repeated-substring-pattern) |
+| [1392-longest-happy-prefix](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/1392-longest-happy-prefix) |
 ## Z Algorithm
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0459-repeated-substring-pattern](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0459-repeated-substring-pattern) |
+| [1392-longest-happy-prefix](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/1392-longest-happy-prefix) |
 ## Knuth–Morris–Pratt Algorithm
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0459-repeated-substring-pattern](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0459-repeated-substring-pattern) |
+| [1392-longest-happy-prefix](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/1392-longest-happy-prefix) |
 ## Boyer–Moore String-Search Algorithm
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Rolling Hash
+|  |
+| ------- |
+| [1392-longest-happy-prefix](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/1392-longest-happy-prefix) |
+## Hash Function
+|  |
+| ------- |
+| [1392-longest-happy-prefix](https://github.com/kaushikanshu0108-pixel/leetcode-solutions/tree/master/1392-longest-happy-prefix) |
 <!---LeetCode Topics End-->
